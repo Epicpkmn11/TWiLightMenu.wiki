@@ -1,16 +1,14 @@
 ### Installing
 1. Download the latest version of `TWiLightMenu-Flashcard.7z` from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases)
 1. Extract `TWiLightMenu-Flashcard.7z`
-1. Copy the `_nds` folder to the flashcard's microSD card root
-1. Copy the `BOOT.NDS` file to the flashcard's microSD card root
-1. Copy the `roms` folder to the flashcard's microSD card root
+1. Copy the `_nds` folder to your flashcard's microSD card root
+1. Copy the `BOOT.NDS` file to your flashcard's microSD card root
+1. Copy the `roms` folder to your flashcard's microSD card root
 1. **DSi/3DS users:** Run TWLMenu++ on the console's SD card, and turn on `SCFG access in Slot-1`
    - This will let you use TWL clock speed and/or VRAM boost on your flashcard games, as well as accessing the console's SD card
 
-
 ### To run games using your flashcard firmware
 1. Extract what's in `Flashcart Loader/(your flashcard)` to the root of the flashcard's microSD card
-
 
 For these flashcards:
 - R4i-SDHC
