@@ -1,3 +1,10 @@
+### 3DS
+1. Install [KirovAir's TWiLight Menu++ Updater fork](https://github.com/KirovAir/TWiLightMenu-Updater/releases)
+   - This will replace the normal TWiLight Menu++ Updater, so use Universal-Updater instead for updating TWiLight Menu++
+1. Select `Extras`, `Boxart`, then press <kbd>X</kbd> to scan the full SD card or <kbd>A</kbd> to select a folder to scan
+1. Choose a boxart size
+1. Choose a border style
+
 ### Windows
 1. Download the latest version of [TWiLightBoxart](https://github.com/KirovAir/TwilightBoxart/releases)
 1. Extract `TwilightBoxart-Windows-UX.zip` and run `TwilightBoxart.exe`
@@ -17,13 +24,6 @@
 1. Run `chmod +x TwilightBoxart.CLI `
 1. Run `./TwilightBoxart.CLI` file by drag dropping it onto your terminal
 1. Say `Yes` if it shows your SD path correctly
-
-### 3DS
-1. Install [KirovAir's TWiLight Menu++ Updater fork](https://github.com/KirovAir/TWiLightMenu-Updater/releases)
-   - This will replace the normal TWiLight Menu++ Updater, so use Universal-Updater instead for updating TWiLight Menu++
-1. Select `Extras`, `Boxart`, then press <kbd>X</kbd> to scan the full SD card or <kbd>A</kbd> to select a folder to scan
-1. Choose a boxart size
-1. Choose a border style
 
 ### Manual
 1. Make sure box art/game cover is set to be shown in TWiLight Menu++ settings.
