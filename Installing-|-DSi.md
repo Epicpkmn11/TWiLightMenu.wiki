@@ -7,6 +7,6 @@
 1. **hiyaCFW users:** Copy the `title` folder to your SD card root.
 
 ### Autobooting with Unlaunch
-1. Turn on your DSi and hold <kbd>A</kbd> and <kbd>B</kbd>
+1. Turn on your DSi while holding <kbd>A</kbd> and <kbd>B</kbd>
 1. Go to `OPTIONS`
 1. Set `NO BUTTON` a button of your choice to the `TWiLight Menu++` that says `BOOT.NDS` on the bottom screen
