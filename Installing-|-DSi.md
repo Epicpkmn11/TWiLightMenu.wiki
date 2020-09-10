@@ -1,3 +1,4 @@
+### Installing
 1. Download the latest `TWiLightMenu-DSi.7z` from [the releases page](https://github.com/DS-Homebrew/TWiLightMenu/releases)
 1. Extract `TWiLightMenu-DSi.7z`
 1. Copy the `_nds` folder to the SD card root
