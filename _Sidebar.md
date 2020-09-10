@@ -5,6 +5,13 @@
    - [Universal-Updater](installing-%7C-3ds-%7C-universal-updater)
    - [Manual](installing-%7C-3ds-%7C-manual)
 
+**Updating**
+- [Flashcard](updating-%7C-flashcard)
+- [DSi](updating-%7C-dsi)
+- [3DS](updating-%7C-3ds)
+   - [Universal-Updater](updating-%7C-3ds-%7C-universal-updater)
+   - [Manual](updating-%7C-3ds-%7C-manual)
+
 **Skinning**
 - [DSi / 3DS themes](how-to-create-DSi-3DS-skins)
    - [Custom Music / SFX](adding-custom-music-sfx)
