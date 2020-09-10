@@ -4,12 +4,13 @@
 - [3DS](installing-%7C-3ds)
    - [Universal-Updater](installing-%7C-3ds-%7C-universal-updater)
    - [Manual](installing-%7C-3ds-%7C-manual)
-   - [Widescreen setup](playing-in-widescreen)
 
 **Skinning**
 - [DSi / 3DS themes](how-to-create-DSi-3DS-skins)
    - [Custom Music / SFX](adding-custom-music-sfx)
 
 **Other**
+- [FAQ](faqs-&-troubleshooting)
 - [Getting box art](how-to-get-box-art-(game-covers))
 - [Download Play / Pictochat in DS Classic Menu](https://github.com/Epicpkmn11/TWiLightMenu/wiki/Enabling-DS-Download-Play-and-Pictochat-in-DS-Classic-Menu)
+- [Widescreen setup](playing-in-widescreen)
