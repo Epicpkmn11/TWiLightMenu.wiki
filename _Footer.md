@@ -1,1 +1,1 @@
-> Need help? Join our Discord server: [DS⁽ⁱ⁾ Mode Hacking](https://discord.gg/yD3spjv)
+Need help? Join our Discord server: [DS⁽ⁱ⁾ Mode Hacking](https://discord.gg/yD3spjv)
