@@ -4,5 +4,9 @@
 1. Copy the `_nds` folder to the SD card root
 1. Copy the `BOOT.NDS` file to the SD card root.
 1. Copy the `roms` folder to the SD card root.
-1. (hiyaCFW users) Copy the `title` folder to the SD card root.
-1. (Unlaunch users without hiyaCFW) In Unlaunch menu, go to options, and set the `NO BUTTON` option to the `TWiLight Menu++` that says `BOOT.NDS` on the bottom screen
+1. **hiyaCFW users:** Copy the `title` folder to the SD card root.
+
+### Autobooting with Unlaunch
+1. Turn on your DSi and hold <kbd>A</kbd> and <kbd>B</kbd>
+1. Go to `OPTIONS`
+1. Set `NO BUTTON` a button of your choice to the `TWiLight Menu++` that says `BOOT.NDS` on the bottom screen
