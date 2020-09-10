@@ -18,7 +18,7 @@
    - [Universal-Updater](updating-%7C-3ds-%7C-universal-updater)
    - [Manual](updating-%7C-3ds-%7C-manual)
 
-</details
+</details>
 
 <details>
 <summary><strong>Skinning</strong></summary>
