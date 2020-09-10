@@ -4,6 +4,7 @@
 1. Select `Extras`, `Boxart`, then press <kbd>X</kbd> to scan the full SD card or <kbd>A</kbd> to select a folder to scan
 1. Choose a boxart size
 1. Choose a border style
+1. Make sure box art is set to be shown in TWiLight Menu++ settings
 
 ### Windows
 1. Download the latest version of [TWiLightBoxart](https://github.com/KirovAir/TwilightBoxart/releases)
@@ -12,6 +13,7 @@
    - If it doesn't find the correct SD card click `Browse...` and select the right one
 1. Change the size, border, etc options to your liking
 1. Click `Start`
+1. On your DS, make sure box art is set to be shown in TWiLight Menu++ settings
 
 ### macOS/Linux
 1. Download the latest version of [TWiLightBoxart](https://github.com/KirovAir/TwilightBoxart/releases)
@@ -24,15 +26,15 @@
 1. Run `chmod +x TwilightBoxart.CLI `
 1. Run `./TwilightBoxart.CLI` file by drag dropping it onto your terminal
 1. Say `Yes` if it shows your SD path correctly
+1. On your DS, make sure box art is set to be shown in TWiLight Menu++ settings
 
 ### Manual
-1. Make sure box art/game cover is set to be shown in TWiLight Menu++ settings.
-2. Download a png box art pack from [here](https://www.gametdb.com/DS/Downloads#cover_packs).
-3. Extract the .png files to `sd:/_nds/TWiLightMenu/boxart`.
-4. Your DS game's box art/game cover will now be shown!
+1. Download a png box art pack from [GameTDB](https://www.gametdb.com/DS/Downloads#cover_packs)
+1. Extract the .png files to `sd:/_nds/TWiLightMenu/boxart`
+1. On your DS, make sure box art is set to be shown in TWiLight Menu++ settings
 
 **To add your own box art:**    
-Place them in `sd:/_nds/TWiLightMenu/boxart`.    
+Place them in `sd:/_nds/TWiLightMenu/boxart`.
 Can either have the game's TID (ex. `ASME.png`), or the filename (ex. `SM64DS.nds.png`).    
 Must be in `.png` format, with the recommended size of 128x115 and maximum of 208x143
 
