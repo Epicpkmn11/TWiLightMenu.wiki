@@ -1,5 +1,5 @@
 <details>
-<summary><strong>Installing</strong></summary>
+<summary><strong>Installing</strong> <a href="installing">(index)</a></summary>
 
 - [Flashcard](installing-%7C-flashcard)
 - [DSi](installing-%7C-dsi)
